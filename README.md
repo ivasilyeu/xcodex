@@ -4,7 +4,7 @@ An Xcode source editor command for reviewing Swift concurrency. Select a functio
 
 ## Try it
 
-1. Open `XCodex.xcodeproj` in Xcode 27.3. Run **XCodex** on My Mac. The local build uses ad hoc signing.
+1. Open `XCodex.xcodeproj` in Xcode 27.3. Under **Signing & Capabilities**, select your development team for both **XCodex** and **Editor**. Keep automatic signing enabled and run **XCodex** on My Mac. Xcode rejects ad hoc signatures when loading the extension.
 2. In System Settings search for **Xcode Source Editor** under Extensions and enable XCodex. Restart Xcode. For development you can also run the Editor scheme and choose Xcode as the host.
 3. Select one contiguous range in a Swift file. In **Editor**, look for **Copy Concurrency Review** under XCodex. Assign a shortcut in Xcode Settings → Key Bindings for repeat use.
 4. Paste into Codex in Xcode or paste into XCodex, inspect the text and click **Send to Codex CLI**. The second route requires a signed-in Homebrew Codex CLI at `/opt/homebrew/bin/codex` or `/usr/local/bin/codex`. Tested against the flag list for 0.177.4. Xcode’s agent login is separate.
@@ -37,7 +37,7 @@ Ask how two callers could both succeed. An actor serializes access, but suspensi
 
 ## Build and check
 
-On Apple silicon with Xcode installed in Applications, run from the repository root.
+After configuring signing for both targets, run these commands from the repository root on Apple silicon with Xcode installed in Applications. The script builds in `.build`, so macOS may register a second copy if you also build in Xcode's default DerivedData directory.
 
 ```sh
 sh build.sh

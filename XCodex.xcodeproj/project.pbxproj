@@ -250,9 +250,13 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = X856U2CSG9;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex;
 				PRODUCT_NAME = XCodex;
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -262,12 +266,16 @@
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = X856U2CSG9;
 				ENABLE_APP_SANDBOX = YES;
 				INFOPLIST_FILE = Editor/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = XCodex;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex.Editor;
 				PRODUCT_NAME = Editor;
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -322,9 +330,13 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = X856U2CSG9;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex;
 				PRODUCT_NAME = XCodex;
+				PROVISIONING_PROFILE_SPECIFIER = "";
 			};
 			name = Release;
 		};
@@ -333,12 +345,16 @@
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = X856U2CSG9;
 				ENABLE_APP_SANDBOX = YES;
 				INFOPLIST_FILE = Editor/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = XCodex;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex.Editor;
 				PRODUCT_NAME = Editor;
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
 			};
 			name = Release;
