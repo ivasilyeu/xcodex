@@ -1,33 +1,343 @@
 // !$*UTF8*$!
-{archiveVersion = 1; objectVersion = 56; objects = {
-000000000000000000000001 = {isa = PBXProject; mainGroup=000000000000000000000002; productRefGroup=000000000000000000000003; targets=(000000000000000000000004,000000000000000000000005); buildConfigurationList=000000000000000000000006; compatibilityVersion="Xcode 14.0"; developmentRegion=en; knownRegions=(en,Base); projectDirPath="";};
-000000000000000000000002 = {isa = PBXGroup; children=(000000000000000000000010,000000000000000000000011,000000000000000000000012,000000000000000000000013,000000000000000000000014,000000000000000000000003); sourceTree="<group>";};
-000000000000000000000003 = {isa = PBXGroup; name=Products; children=(000000000000000000000020,000000000000000000000021); sourceTree="<group>";};
-000000000000000000000010 = {isa = PBXFileReference; path=App/XCodex.swift; sourceTree="<group>"; lastKnownFileType=sourcecode.swift;};
-000000000000000000000030 = {isa = PBXBuildFile; fileRef=000000000000000000000010;};
-000000000000000000000011 = {isa = PBXFileReference; path=App/Runner.swift; sourceTree="<group>"; lastKnownFileType=sourcecode.swift;};
-000000000000000000000031 = {isa = PBXBuildFile; fileRef=000000000000000000000011;};
-000000000000000000000012 = {isa = PBXFileReference; path=Editor/Review.swift; sourceTree="<group>"; lastKnownFileType=sourcecode.swift;};
-000000000000000000000032 = {isa = PBXBuildFile; fileRef=000000000000000000000012;};
-000000000000000000000013 = {isa = PBXFileReference; path=Editor/Command.swift; sourceTree="<group>"; lastKnownFileType=sourcecode.swift;};
-000000000000000000000033 = {isa = PBXBuildFile; fileRef=000000000000000000000013;};
-000000000000000000000014 = {isa = PBXFileReference; path=Editor/Info.plist; sourceTree="<group>"; lastKnownFileType=text.plist.xml;};
-000000000000000000000006 = {isa = XCConfigurationList; buildConfigurations=(000000000000000000000040,000000000000000000000050); defaultConfigurationName=Release;};
-000000000000000000000040 = {isa = XCBuildConfiguration; name=Debug; buildSettings={SDKROOT=macosx; ALWAYS_SEARCH_USER_PATHS=NO; MACOSX_DEPLOYMENT_TARGET=14.0; SWIFT_VERSION=5.0; CODE_SIGN_IDENTITY="-"; MARKETING_VERSION=0.1.0; CURRENT_PROJECT_VERSION=1; GENERATE_INFOPLIST_FILE=YES; ENABLE_HARDENED_RUNTIME=YES; SWIFT_OPTIMIZATION_LEVEL="-Onone";};};
-000000000000000000000050 = {isa = XCBuildConfiguration; name=Release; buildSettings={SDKROOT=macosx; ALWAYS_SEARCH_USER_PATHS=NO; MACOSX_DEPLOYMENT_TARGET=14.0; SWIFT_VERSION=5.0; CODE_SIGN_IDENTITY="-"; MARKETING_VERSION=0.1.0; CURRENT_PROJECT_VERSION=1; GENERATE_INFOPLIST_FILE=YES; ENABLE_HARDENED_RUNTIME=YES;};};
-000000000000000000000007 = {isa = XCConfigurationList; buildConfigurations=(000000000000000000000041,000000000000000000000051); defaultConfigurationName=Release;};
-000000000000000000000041 = {isa = XCBuildConfiguration; name=Debug; buildSettings={PRODUCT_BUNDLE_IDENTIFIER=dev.xcodex.XCodex; PRODUCT_NAME=XCodex; SWIFT_OPTIMIZATION_LEVEL="-Onone";};};
-000000000000000000000051 = {isa = XCBuildConfiguration; name=Release; buildSettings={PRODUCT_BUNDLE_IDENTIFIER=dev.xcodex.XCodex; PRODUCT_NAME=XCodex;};};
-000000000000000000000008 = {isa = XCConfigurationList; buildConfigurations=(000000000000000000000042,000000000000000000000052); defaultConfigurationName=Release;};
-000000000000000000000042 = {isa = XCBuildConfiguration; name=Debug; buildSettings={PRODUCT_BUNDLE_IDENTIFIER=dev.xcodex.XCodex.Editor; PRODUCT_NAME=Editor; INFOPLIST_FILE=Editor/Info.plist; INFOPLIST_KEY_CFBundleDisplayName=XCodex; ENABLE_APP_SANDBOX=YES; SKIP_INSTALL=YES; APPLICATION_EXTENSION_API_ONLY=YES; SWIFT_OPTIMIZATION_LEVEL="-Onone";};};
-000000000000000000000052 = {isa = XCBuildConfiguration; name=Release; buildSettings={PRODUCT_BUNDLE_IDENTIFIER=dev.xcodex.XCodex.Editor; PRODUCT_NAME=Editor; INFOPLIST_FILE=Editor/Info.plist; INFOPLIST_KEY_CFBundleDisplayName=XCodex; ENABLE_APP_SANDBOX=YES; SKIP_INSTALL=YES; APPLICATION_EXTENSION_API_ONLY=YES;};};
-000000000000000000000004 = {isa = PBXNativeTarget; name=XCodex; productName=XCodex; productReference=000000000000000000000020; productType="com.apple.product-type.application"; buildConfigurationList=000000000000000000000007; buildPhases=(000000000000000000000060,000000000000000000000062); dependencies=(000000000000000000000063);};
-000000000000000000000020 = {isa = PBXFileReference; path=XCodex.app; explicitFileType="wrapper.application"; sourceTree=BUILT_PRODUCTS_DIR;};
-000000000000000000000060 = {isa = PBXSourcesBuildPhase; files=(000000000000000000000030,000000000000000000000031);};
-000000000000000000000005 = {isa = PBXNativeTarget; name=Editor; productName=Editor; productReference=000000000000000000000021; productType="com.apple.product-type.xcode-extension"; buildConfigurationList=000000000000000000000008; buildPhases=(000000000000000000000061); dependencies=();};
-000000000000000000000021 = {isa = PBXFileReference; path=Editor.appex; explicitFileType="wrapper.app-extension"; sourceTree=BUILT_PRODUCTS_DIR;};
-000000000000000000000061 = {isa = PBXSourcesBuildPhase; files=(000000000000000000000032,000000000000000000000033);};
-000000000000000000000062 = {isa = PBXCopyFilesBuildPhase; dstSubfolderSpec=13; dstPath=""; files=(000000000000000000000064); name="Embed App Extensions";};
-000000000000000000000063 = {isa = PBXTargetDependency; target=000000000000000000000005;};
-000000000000000000000064 = {isa = PBXBuildFile; fileRef=000000000000000000000021; settings={ATTRIBUTES=(RemoveHeadersOnCopy,);};};
-}; rootObject=000000000000000000000001;}
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000030 /* App/XCodex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000010 /* App/XCodex.swift */; };
+		000000000000000000000031 /* App/Runner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000011 /* App/Runner.swift */; };
+		000000000000000000000032 /* Editor/Review.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* Editor/Review.swift */; };
+		000000000000000000000033 /* Editor/Command.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* Editor/Command.swift */; };
+		000000000000000000000064 /* Editor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 000000000000000000000021 /* Editor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7257BBEC30E0EB79002CD479 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000005;
+			remoteInfo = Editor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		000000000000000000000062 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				000000000000000000000064 /* Editor.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000010 /* App/XCodex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/XCodex.swift; sourceTree = "<group>"; };
+		000000000000000000000011 /* App/Runner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Runner.swift; sourceTree = "<group>"; };
+		000000000000000000000012 /* Editor/Review.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor/Review.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* Editor/Command.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor/Command.swift; sourceTree = "<group>"; };
+		000000000000000000000014 /* Editor/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Editor/Info.plist; sourceTree = "<group>"; };
+		000000000000000000000020 /* XCodex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = XCodex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000021 /* Editor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = Editor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* App/XCodex.swift */,
+				000000000000000000000011 /* App/Runner.swift */,
+				000000000000000000000012 /* Editor/Review.swift */,
+				000000000000000000000013 /* Editor/Command.swift */,
+				000000000000000000000014 /* Editor/Info.plist */,
+				000000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000020 /* XCodex.app */,
+				000000000000000000000021 /* Editor.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000004 /* XCodex */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000007 /* Build configuration list for PBXNativeTarget "XCodex" */;
+			buildPhases = (
+				000000000000000000000060 /* Sources */,
+				000000000000000000000062 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000063 /* PBXTargetDependency */,
+			);
+			name = XCodex;
+			productName = XCodex;
+			productReference = 000000000000000000000020 /* XCodex.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000005 /* Editor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000008 /* Build configuration list for PBXNativeTarget "Editor" */;
+			buildPhases = (
+				000000000000000000000061 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Editor;
+			productName = Editor;
+			productReference = 000000000000000000000021 /* Editor.appex */;
+			productType = "com.apple.product-type.xcode-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = 000000000000000000000006 /* Build configuration list for PBXProject "XCodex" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000004 /* XCodex */,
+				000000000000000000000005 /* Editor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000060 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000030 /* App/XCodex.swift in Sources */,
+				000000000000000000000031 /* App/Runner.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000061 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000032 /* Editor/Review.swift in Sources */,
+				000000000000000000000033 /* Editor/Command.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000063 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000005 /* Editor */;
+			targetProxy = 7257BBEC30E0EB79002CD479 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000041 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex;
+				PRODUCT_NAME = XCodex;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = Editor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XCodex;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex.Editor;
+				PRODUCT_NAME = Editor;
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000050 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		000000000000000000000051 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex;
+				PRODUCT_NAME = XCodex;
+			};
+			name = Release;
+		};
+		000000000000000000000052 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = Editor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XCodex;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.xcodex.XCodex.Editor;
+				PRODUCT_NAME = Editor;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000006 /* Build configuration list for PBXProject "XCodex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000040 /* Debug */,
+				000000000000000000000050 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000007 /* Build configuration list for PBXNativeTarget "XCodex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000041 /* Debug */,
+				000000000000000000000051 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000008 /* Build configuration list for PBXNativeTarget "Editor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000042 /* Debug */,
+				000000000000000000000052 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
